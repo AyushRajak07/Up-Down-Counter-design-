@@ -1,4 +1,4 @@
-# 8-Bit Synchronous Up/Down Counter: RTL-to-GDSII Flow
+# 8-Bit Synchronous Up/Down Counter:
 
 ## 📌 Project Overview
 This repository contains the complete ASIC design flow for an 8-bit Synchronous Up/Down Counter. The project was driven from behavioral RTL through logic synthesis and into physical design (layout) using industry-standard Cadence EDA tools and a TSMC 180nm technology node.
