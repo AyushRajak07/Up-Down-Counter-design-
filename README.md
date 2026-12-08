@@ -6,7 +6,7 @@ This repository contains the complete ASIC design flow for an 8-bit Synchronous 
 This project serves as a foundational proof-of-concept for executing a complete Digital VLSI front-end 
 
 ## 🛠️ Tools & Technology
-* **Technology Node:** TSMC 180nm (slow corner library for worst-case analysis)
+
 * **Simulation & Verification:** Xilinx Vivado
 * **Logic Synthesis:** Xilinx Vivado
 
